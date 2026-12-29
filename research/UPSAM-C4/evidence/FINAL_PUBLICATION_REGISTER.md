@@ -6,6 +6,8 @@
 - 15 checked declarations, 15 printed axiom audits; standard Lean axioms only, no sorryAx. 29,442 exact synthetic checks and 3 regression tests passed.
 - PDF Git blob 14c391f9b45e781d0e154c64889252e476253c7e; Lean Git blob 2c75a67286ecf80918efee17b057410967a1a8ba.
 
+- Subsequent exact-source PR run 52466522300, job 162307748467, passed at PR head f308d32de7bd64d8b2fa2ff4d531d83c9a29bb0b (merge checkout 815ef9c9634baa07079b07612104d1fbbc852a59): https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52466522300/job/162307748467. Same Lean source hash and finite scope; no physical conjecture proved.
+
 ## Live publication
 Both pages independently observed as Published Preprint on SciLayer under Ilakkuvaselvi Manoharan, December 28, 2026. Complete PDF link and corrected display-math section headings verified after redeployment. CC BY 4.0. No peer-review claim.
 - Foundation: https://sci-layer.vercel.app/articles/universal-probabilistic-state-assignment-model
@@ -14,21 +16,15 @@ Both pages independently observed as Published Preprint on SciLayer under Ilakku
 - SciLayer main publication commit: https://github.com/ilakkmanoharan/SciLayer/commit/8d2d5a902169c907adf091540241ae1ee54c0825
 - Math/PDF link formatting correction: https://github.com/ilakkmanoharan/SciLayer/commit/e1df574b63f3476355f137dd2959a74da324915e
 
-## Review batches
-The final PDF and Lean source blobs were confirmed at the archived research refs. PRs are open, not merged. Private original concept/progress preserved in the UPSAM backup, LemmaPilot and book_writing. Raw notes are not in the public packet.
+## Review batches — reconciled 2026-12-29 (UTC)
+The final PDF and Lean source blobs were confirmed at the archived research refs. These public PRs were open and unmerged at the observation below. Private provenance and backup receipts are maintained separately; no private identifiers or raw notes are included here.
 
-- UniversalProbabilisticStateAssignmentModel: https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1; commit dd5c0ed68b37496aded099c953252a874fa17ff5
-- UniversalProbabilisticStateAssignmentModel-backup: https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel-backup/pull/1; commit 8a3783301e46cac7a4eaeec0b1933a0ec2531069
-- LemmaPilot: https://github.com/ilakkmanoharan/LemmaPilot/pull/151; commit 6e5c7a1b47bf5625d3c04398b7d17dacea05c098
-- LemmaPilot-backup: https://github.com/ilakkmanoharan/LemmaPilot-backup/pull/37; commit 57b2562821ada776eb40aa7d52eabe68f953ef98
-- lemmalib: https://github.com/ilakkmanoharan/lemmalib/pull/90; commit ab2c9b1299922921883625da7e41f747cf65e80f
-- lemmalib-backup: https://github.com/ilakkmanoharan/lemmalib-backup/pull/38; commit c07497fb6b85cbc1e8fdfb22585e6efcbf64eae5
-- ilak-conjectures: https://github.com/ilakkmanoharan/ilak-conjectures/pull/87; commit 7a4d1dde4ac275d922e79606d19178056e085251
-- Ilak-conjectures-backup: https://github.com/ilakkmanoharan/Ilak-conjectures-backup/pull/4; commit 41924fd51b889fc36e9b17d0fb42269ee1e84e19; matching mirrored source ref 7a4d1dde4ac275d922e79606d19178056e085251
-- LemmaPilot-evidence: https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/64; commit 50fbe4c0465fab509d6c3e6fafad44dafbc616ab
-- book_writing: https://github.com/ilakkmanoharan/book_writing/pull/64; commit 79522f3dcee97d41e541cc659a71d54e2a22c688
+- UniversalProbabilisticStateAssignmentModel: https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1; observed head f308d32de7bd64d8b2fa2ff4d531d83c9a29bb0b
+- ilak-conjectures: https://github.com/ilakkmanoharan/ilak-conjectures/pull/87; observed head 2ff359463bde57f32848e5dd56a6084737ba8aa7
+- lemmalib: https://github.com/ilakkmanoharan/lemmalib/pull/90; observed head 4578b0f5a4066b6c29842d26bdc204e46b8f837f
+- LemmaPilot-evidence: https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/64; observed head 76dbbc385810ea034fd569e1dbcc0d04ba8636d3
 
-Backup status: Ilak-conjectures backup research ref matches its public source commit exactly; separate review branch needed because backup main has unrelated history. UPSAM backup, LemmaPilot backup and LemmaLib backup preserve matching research files on independent commits. The LemmaPilot sync workflow run 52443721941 failed; no duplicate private paid CI was initiated. Exact full-ref reconciliation remains open. 
+A subsequent metadata-only correction preserves the original verified Lean and PDF blobs, not a new mathematical claim. Public archive review is distinct from official upstream theorem acceptance. See [PUBLICATION_RECEIPTS.md](../PUBLICATION_RECEIPTS.md) for separate venue dispositions and limits.
 
 ## Further dissemination
 Deposit metadata is prepared with author, ORCID, title, version, CC BY 4.0, provenance, and AI disclosure; no new DOI, submissions, acceptance, ORCID entry or Scholar indexing claimed. Zenodo assigns a DOI on publication; use one canonical deposit after checking for duplicates (https://help.zenodo.org/docs/get-started/quickstart/). alphaXiv, arXiv, Figshare and OSF community preprint providers require venue-specific eligibility, review/attestation as applicable and duplicate checks. OSF provider submissions undergo premode​​ration (https://help.osf.io/article/376-preprints-home); potential route only after assessing topical scope. ORCID record linkage and Google Scholar indexing are separate steps. CCChallenge, FractalDynamicsAtlas, and the gravity-focused SpacetimeGeometryLab excluded on scope. No unsupported upstream mathematical conjecture is submitted: the verified finite identities are elementary support for the optics protocol, not open upstream theorems.
