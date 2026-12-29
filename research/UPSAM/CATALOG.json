@@ -123,7 +123,7 @@
             "pdf_blob": "9bf1e04a6fc309ad3138086fa49080760fe9656e"
           },
           "c43": {
-            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/db3120662b2ace780a98bb3f7bd2ba45194a8bad/research/UPSAM-C4.3/manuscript.md",
+            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b405783a46e5b0a184b68297eec512a47609fa09/research/UPSAM-C4.3/manuscript.md",
             "batch_pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/8",
             "verification": {
               "head": "db3120662b2ace780a98bb3f7bd2ba45194a8bad",
@@ -338,7 +338,69 @@
               }
             ],
             "official_receipt": null,
-            "official_status": "No exact eligible registered target established for known standard channel constructions. External venue submission not completed; SciLayer file chooser did not retain selected paper."
+            "official_status": "No exact eligible registered target established for known standard channel constructions. External venue submission not completed; SciLayer file chooser did not retain selected paper.",
+            "integration_head": "b405783a46e5b0a184b68297eec512a47609fa09",
+            "main_pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b405783a46e5b0a184b68297eec512a47609fa09/research/UPSAM-C4.3/pdf/UPSAM-C4.3-main.pdf",
+            "receipt": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b405783a46e5b0a184b68297eec512a47609fa09/research/UPSAM-C4.3/evidence/CHECKER_RECEIPT.json",
+            "component_prs": [
+              {
+                "id": "R1-H1",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/9",
+                "sha": "80a0f965cf5d5cd5f0906e0d1f573fed8aae6db7",
+                "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/80a0f965cf5d5cd5f0906e0d1f573fed8aae6db7/research/UPSAM-C4.3/papers/R1-H1.md",
+                "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/80a0f965cf5d5cd5f0906e0d1f573fed8aae6db7/research/UPSAM-C4.3/pdf/R1-H1.pdf"
+              },
+              {
+                "id": "R2-H1",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/10",
+                "sha": "c10e3ed1eba40e8e98e588013258f344ef43768c",
+                "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/c10e3ed1eba40e8e98e588013258f344ef43768c/research/UPSAM-C4.3/papers/R2-H1.md",
+                "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/c10e3ed1eba40e8e98e588013258f344ef43768c/research/UPSAM-C4.3/pdf/R2-H1.pdf"
+              },
+              {
+                "id": "R2-H2",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/11",
+                "sha": "e38fb25be5edcac18bb36550529374054b262545",
+                "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/e38fb25be5edcac18bb36550529374054b262545/research/UPSAM-C4.3/papers/R2-H2.md",
+                "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/e38fb25be5edcac18bb36550529374054b262545/research/UPSAM-C4.3/pdf/R2-H2.pdf"
+              },
+              {
+                "id": "R3-H1",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/12",
+                "sha": "58c514d5217635cf50f11f54e65ffcfb8dce692a",
+                "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/58c514d5217635cf50f11f54e65ffcfb8dce692a/research/UPSAM-C4.3/papers/R3-H1.md",
+                "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/58c514d5217635cf50f11f54e65ffcfb8dce692a/research/UPSAM-C4.3/pdf/R3-H1.pdf"
+              },
+              {
+                "id": "R4-H1",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/13",
+                "sha": "8b0e1b28724373f039d90ec0ed19097e250aa466",
+                "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/8b0e1b28724373f039d90ec0ed19097e250aa466/research/UPSAM-C4.3/papers/R4-H1.md",
+                "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/8b0e1b28724373f039d90ec0ed19097e250aa466/research/UPSAM-C4.3/pdf/R4-H1.pdf"
+              }
+            ],
+            "public_batch_prs": [
+              {
+                "repo": "UniversalProbabilisticStateAssignmentModel",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/8",
+                "head": "b405783a46e5b0a184b68297eec512a47609fa09"
+              },
+              {
+                "repo": "lemmalib",
+                "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/95",
+                "head": "bebe60066ed286a0f525b54f92323b1f647848d1"
+              },
+              {
+                "repo": "ilak-conjectures",
+                "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/92",
+                "head": "72b4056f05c450b79d98c21fb6afc0438d77e5b0"
+              },
+              {
+                "repo": "LemmaPilot-evidence",
+                "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/69",
+                "head": "efb2f4d3454e58e4322f90db2930d2fc06e3e2cc"
+              }
+            ]
           }
         },
         {
