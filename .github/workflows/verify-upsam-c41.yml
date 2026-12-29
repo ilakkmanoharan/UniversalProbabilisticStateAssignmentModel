@@ -1,0 +1,37 @@
+name: UPSAM C4.1 complex matrix algebra
+on:
+  pull_request:
+    paths:
+      - 'research/UPSAM-C4.1/formal/**'
+      - '.github/workflows/verify-upsam-c41.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/UPSAM-C4.1/formal
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch pinned dependency and binary cache
+        run: |
+          lake update
+          lake exe cache get
+      - name: Check complex matrix statements
+        run: |
+          set -o pipefail
+          lean --version
+          sha256sum UPSAMInstruments.lean
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' UPSAMInstruments.lean; then exit 1; fi
+          lake env lean UPSAMInstruments.lean 2>&1 | tee /tmp/c41-lean.log
+          if grep -q sorryAx /tmp/c41-lean.log; then exit 1; fi
