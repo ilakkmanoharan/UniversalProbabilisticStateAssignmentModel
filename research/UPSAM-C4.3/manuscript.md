@@ -20,3 +20,7 @@ Reference: IBM Quantum Learning, [Channel representations](https://quantum.cloud
 
 ## R4.H1 — Explicit two-path dephasing
 For t∈[-1,1], set a=√((1+t)/2), b=√((1-t)/2). The real square-root identities give a²+b²=1 and a²-b²=t. K₀=aI and K₁=bZ satisfy completeness; their summed congruences implement the entrywise dephasing law (off-diagonal scaling t). This gives the concrete Kraus representation of the earlier C7 model, thereby connecting the general map to that specific map. The hypothesis that physical exposure changes t beyond conventional noise remains open.
+
+
+## Verification receipt
+Successful exact source kernel audit: https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52476454947/job/162340268553. Checked commit: db3120662b2ace780a98bb3f7bd2ba45194a8bad. All twenty individually named theorems depend only on propext, Classical.choice, Quot.sound. See [PAPERS.md](PAPERS.md) and [evidence/CHECKER_RECEIPT.json](evidence/CHECKER_RECEIPT.json) for individual links and source digests; this later documentation update does not change verified Lean files.
