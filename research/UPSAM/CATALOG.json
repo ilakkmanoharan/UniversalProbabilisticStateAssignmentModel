@@ -12,20 +12,64 @@
         {
           "id": "UPSAM-C4",
           "title": "Residual Quantum Coherence",
-          "status": "restricted finite certificates; 15 theorem audits previously reported, genuine complex formalization and real calibration open",
+          "status": "C4.1 six genuine complex matrix identities kernel verified; general complete positivity, normalized density type and C4.2 real apparatus calibration open",
           "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1",
           "next": [
             {
               "id": "UPSAM-C4.1",
               "status": "ready",
-              "objective": "Formalize complex projective instruments and finite matrix CPTP channels; separate CP, trace, outcome normalization, and nondestructive evolution. C7 analytical projective-instrument derivation is first reduction, not kernel proof."
+              "objective": "Next after verified complex projector/trace/partial-trace algebra: prove projector self-adjointness/idempotence and Kraus completeness then positive semidefinite preservation under arbitrary ancilla; normalized conditional density state for positive outcome probability."
             },
             {
               "id": "UPSAM-C4.2",
               "status": "blocked-real-apparatus",
-              "objective": "Independently obtain B_cal(g) for real single photon interferometer. Prepare preregistration and uncertainty estimator; no fabricated data. 203008 planned heralds not collected."
+              "objective": "Run independent preregistered calibration and produce measured B_cal, raw herald data, controls, systematic transfer bound. Theoretical all-herald envelope prepared; actual calibration unavailable. Advance Mathlib statistical confidence proofs independently."
             }
-          ]
+          ],
+          "c41": {
+            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/5e824ae3852d9458d706fe1ea32b168b9294a28f/research/UPSAM-C4.1/manuscript.md",
+            "public_batch_prs": [
+              {
+                "repo": "UniversalProbabilisticStateAssignmentModel",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/3",
+                "head": "5e824ae3852d9458d706fe1ea32b168b9294a28f"
+              },
+              {
+                "repo": "lemmalib",
+                "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/92",
+                "head": "f2ddadb639c44d064ea350118cef9684c2a45620"
+              },
+              {
+                "repo": "ilak-conjectures",
+                "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/89",
+                "head": "52c5f7180e17737356df53344507f1a6443e9b8b"
+              },
+              {
+                "repo": "LemmaPilot-evidence",
+                "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/66",
+                "head": "4451027b060eb949d2e270de49d37ce3c12ab7ec"
+              }
+            ],
+            "run": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52473217440/job/162329656359",
+            "head": "5e824ae3852d9458d706fe1ea32b168b9294a28f",
+            "lean": "4.19.0",
+            "mathlib": "v4.19.0",
+            "theorems": [
+              "projector_complete",
+              "projective_sandwich",
+              "record_trace_sum",
+              "dephase_trace",
+              "dephase_compose",
+              "partial_trace_invariance"
+            ],
+            "kernel": "success",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "scope": "Complex two-path matrix algebra; not complete positivity or all generalized instruments"
+          }
         },
         {
           "id": "UPSAM-C5",
@@ -85,7 +129,9 @@
               "port_nonnegative"
             ],
             "synthetic_exact_checks": 15873,
-            "scope": "Integer companion identities only; not complex operator formalization or empirical tests."
+            "scope": "Integer companion identities only; not complex operator formalization or empirical tests.",
+            "current_pdf_head": "b53c286a9ca1320971fdb2c7e764118406f12405",
+            "current_pdf_head_run": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52473559727"
           },
           "reductions": [
             {
@@ -145,12 +191,34 @@
             {
               "id": "UPSAM-C7.1",
               "status": "ready",
-              "objective": "Prove complex finite channel in Lean, starting with 2x2 Kraus completeness and arbitrary finite ancilla partial trace."
+              "objective": "Complex dephasing trace/composition and ancillary partial trace now kernel verified in C4.1; next explicit complex Kraus completeness and arbitrary-ancilla positivity."
             },
             {
               "id": "UPSAM-C7.2",
               "status": "ready",
               "objective": "Derive identifiability conditions and an independently calibrated confidence witness; determine operational meaning of g; compare null and conventional noise."
+            }
+          ],
+          "pdfs": [
+            {
+              "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/UPSAM-C7-main.pdf",
+              "blob": "7882f8ef5250a14c542325939d950e4bc93a5e00"
+            },
+            {
+              "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/C7-R1-H1.pdf",
+              "blob": "a8a71f01d3348f5856eeacf1427cb3c9fd9d2fac"
+            },
+            {
+              "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/C7-R2-H1.pdf",
+              "blob": "3bfb42e2eb5d2e054edeb602f3b2048cbc50503c"
+            },
+            {
+              "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/C7-R2-H2.pdf",
+              "blob": "1ceac1b7eb2266470836008d6697da4bd66cb5b5"
+            },
+            {
+              "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/C7-R3-H2.pdf",
+              "blob": "570a513d96ed88a4f3fdcee66562665ebf8fe534"
             }
           ]
         }
