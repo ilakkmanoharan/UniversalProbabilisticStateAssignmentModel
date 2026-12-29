@@ -1,0 +1,236 @@
+{
+  "schema": "lemmapilot.research.catalog.v1",
+  "theory_id": "UPSAM",
+  "title": "Universal Probabilistic State Assignment Model",
+  "updated": "2026-12-29",
+  "policy": "Autonomous durable queue: advance ready atomic objectives and immediately preserve evidence; don't wait for a user prompt. Keep open conjectures open and experiments distinct from synthetic checks.",
+  "areas": [
+    {
+      "id": "UPSAM-A1",
+      "title": "Quantum Measurement and Dynamics",
+      "conjectures": [
+        {
+          "id": "UPSAM-C4",
+          "title": "Residual Quantum Coherence",
+          "status": "restricted finite certificates; 15 theorem audits previously reported, genuine complex formalization and real calibration open",
+          "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1",
+          "next": [
+            {
+              "id": "UPSAM-C4.1",
+              "status": "ready",
+              "objective": "Formalize complex projective instruments and finite matrix CPTP channels; separate CP, trace, outcome normalization, and nondestructive evolution. C7 analytical projective-instrument derivation is first reduction, not kernel proof."
+            },
+            {
+              "id": "UPSAM-C4.2",
+              "status": "blocked-real-apparatus",
+              "objective": "Independently obtain B_cal(g) for real single photon interferometer. Prepare preregistration and uncertainty estimator; no fabricated data. 203008 planned heralds not collected."
+            }
+          ]
+        },
+        {
+          "id": "UPSAM-C5",
+          "title": "Efficient Compositional State Representation",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C5.1",
+              "status": "ready",
+              "objective": "Formalize tensor-product and sparse state representation size bounds; specify exact vs approximate complexity."
+            }
+          ]
+        },
+        {
+          "id": "UPSAM-C7",
+          "title": "Consistent Probabilistic Assignment Dynamics",
+          "status": "restricted analytical construction plus six verified supporting integer lemmas; empirical exposure law and new-physics identifiability open",
+          "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/a998b171578e54d1a7babbe4222b25dc9f03483b/research/UPSAM-C7/manuscript.md",
+          "public_batch_prs": [
+            {
+              "repo": "UniversalProbabilisticStateAssignmentModel",
+              "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/2",
+              "head": "a998b171578e54d1a7babbe4222b25dc9f03483b"
+            },
+            {
+              "repo": "lemmalib",
+              "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/91",
+              "head": "2201633b00830224e36358128cb8492a597cd517"
+            },
+            {
+              "repo": "ilak-conjectures",
+              "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/88",
+              "head": "192a24eafd2503997099d76f203971d88fdc356c"
+            },
+            {
+              "repo": "LemmaPilot-evidence",
+              "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/65",
+              "head": "48bde97774f3f1e67cdd1dba59d2e58adac3f4ad"
+            }
+          ],
+          "verification": {
+            "run": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52472084968/job/162325936879",
+            "head": "a998b171578e54d1a7babbe4222b25dc9f03483b",
+            "lean": "4.19.0",
+            "kernel": "success",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "theorems": [
+              "weights_sum",
+              "weights_nonneg",
+              "scaled_composition",
+              "diagonal_marginal",
+              "port_normalization",
+              "port_nonnegative"
+            ],
+            "synthetic_exact_checks": 15873,
+            "scope": "Integer companion identities only; not complex operator formalization or empirical tests."
+          },
+          "reductions": [
+            {
+              "id": "C7-R1",
+              "hypotheses": [
+                {
+                  "id": "C7-R1.H1",
+                  "status": "analytical CPTP; weights_sum and weights_nonneg verified"
+                },
+                {
+                  "id": "C7-R1.H2",
+                  "status": "analytical projective instrument; complex Lean open"
+                }
+              ]
+            },
+            {
+              "id": "C7-R2",
+              "hypotheses": [
+                {
+                  "id": "C7-R2.H1",
+                  "status": "analytical composition; scaled_composition verified"
+                },
+                {
+                  "id": "C7-R2.H2",
+                  "status": "analytical remote marginal; diagonal_marginal verified"
+                }
+              ]
+            },
+            {
+              "id": "C7-R3",
+              "hypotheses": [
+                {
+                  "id": "C7-R3.H1",
+                  "status": "open empirical exposure law"
+                },
+                {
+                  "id": "C7-R3.H2",
+                  "status": "conditional analytic visibility; port_normalization and port_nonnegative verified"
+                }
+              ]
+            },
+            {
+              "id": "C7-R4",
+              "hypotheses": [
+                {
+                  "id": "C7-R4.H1",
+                  "status": "blocked actual calibration"
+                },
+                {
+                  "id": "C7-R4.H2",
+                  "status": "open physical identifiability"
+                }
+              ]
+            }
+          ],
+          "next": [
+            {
+              "id": "UPSAM-C7.1",
+              "status": "ready",
+              "objective": "Prove complex finite channel in Lean, starting with 2x2 Kraus completeness and arbitrary finite ancilla partial trace."
+            },
+            {
+              "id": "UPSAM-C7.2",
+              "status": "ready",
+              "objective": "Derive identifiability conditions and an independently calibrated confidence witness; determine operational meaning of g; compare null and conventional noise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UPSAM-A2",
+      "title": "Observer-Relative Reality",
+      "conjectures": [
+        {
+          "id": "UPSAM-C1",
+          "title": "Contextual Record Reconstruction",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C1.1",
+              "status": "ready",
+              "objective": "Finite compatibility of consistent marginal records; distinguish joint extension from contextuality."
+            }
+          ]
+        },
+        {
+          "id": "UPSAM-C6",
+          "title": "Observer-Relative Record Reconciliation",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C6.1",
+              "status": "ready",
+              "objective": "Build compatibility relation for observer coordinate transformations and compositional reconciliation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UPSAM-A3",
+      "title": "Biological State Spaces and Identity",
+      "conjectures": [
+        {
+          "id": "UPSAM-C2",
+          "title": "Genome-Dependent Developmental Constraints",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C2.1",
+              "status": "ready",
+              "objective": "Conditional stochastic kernels and support monotonicity under specified genomic and environmental constraints; no genetic determinism assumption."
+            }
+          ]
+        },
+        {
+          "id": "UPSAM-C3",
+          "title": "Recoverable Biological Information",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C3.1",
+              "status": "ready",
+              "objective": "Specify observable recovery map, data-processing bound, distinguish information persistence from personal consciousness."
+            }
+          ]
+        },
+        {
+          "id": "UPSAM-C8",
+          "title": "Emergent Biological Individuality",
+          "status": "open",
+          "next": [
+            {
+              "id": "UPSAM-C8.1",
+              "status": "ready",
+              "objective": "Define continuity and organizational equivalence relations; no post-death identity claim."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "C7": "owner GitHub batch PRs open; external eligibility/novelty not established; no official submission or publication receipt",
+    "C4": "SciLayer receipt previously reported; reconcile exact receipt independently; no duplication"
+  }
+}
