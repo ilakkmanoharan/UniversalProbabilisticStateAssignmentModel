@@ -1,0 +1,37 @@
+name: UPSAM C4.3 kernel and axioms
+on:
+  pull_request:
+    paths:
+      - 'research/UPSAM-C4.3/formal/**'
+      - '.github/workflows/verify-upsam-c43.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || github.head_ref == 'research/upsam-c43-20261229-batch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/UPSAM-C4.3/formal
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch pinned dependency and binary cache
+        run: |
+          lake update
+          lake exe cache get
+      - name: Check exact declarations and axioms
+        run: |
+          set -o pipefail
+          lean --version
+          sha256sum *.lean
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' *.lean; then exit 1; fi
+          for src in *.lean; do lake env lean "$src" 2>&1 | tee -a /tmp/c43-lean.log; done
+          if grep -q sorryAx /tmp/c43-lean.log; then exit 1; fi
