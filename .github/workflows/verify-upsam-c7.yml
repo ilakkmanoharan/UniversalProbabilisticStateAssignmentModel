@@ -1,0 +1,35 @@
+name: UPSAM C7 exact checks and Lean candidate
+on:
+  pull_request:
+    paths:
+      - 'research/UPSAM-C7/**'
+      - '.github/workflows/verify-upsam-c7.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify exact checks
+        run: |
+          cd research/UPSAM-C7
+          sha256sum -c SHA256SUMS
+          python3 experiments/checks.py > /tmp/c7-result.json
+          diff -u experiments/results.json /tmp/c7-result.json
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Kernel and axiom audit
+        run: |
+          set -o pipefail
+          lean --version
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' research/UPSAM-C7/lean/UPSAMC7.lean; then exit 1; fi
+          lean research/UPSAM-C7/lean/UPSAMC7.lean 2>&1 | tee /tmp/c7-lean.log
+          if grep -q sorryAx /tmp/c7-lean.log; then exit 1; fi
