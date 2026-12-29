@@ -5,7 +5,7 @@ namespace UPSAMKraus
 
 variable {n k : Type*} [Fintype n] [Fintype k]
 
-def krausMap (K : k → Matrix n n ℂ) (ρ : Matrix n n ℂ) : Matrix n n ℂ :=
+noncomputable def krausMap (K : k → Matrix n n ℂ) (ρ : Matrix n n ℂ) : Matrix n n ℂ :=
   ∑ i, K i * ρ * (K i)ᴴ
 
 theorem kraus_positive (K : k → Matrix n n ℂ) (ρ : Matrix n n ℂ)

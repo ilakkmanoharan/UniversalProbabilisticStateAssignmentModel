@@ -17,3 +17,6 @@ For a two-path coordinate projector P_a, entrywise calculations show P_a†=P_a 
 All Lean declarations are candidates until the exact public kernel audit succeeds. The formalization assumes finite index types, a supplied complete family, and positive outcome mass when conditioning. It does not claim arbitrary infinite-dimensional channels, that all channels possess a Kraus representation, an empirical novel law, or actual experimental calibration. C4.2 remains data-dependent.
 
 Reference: IBM Quantum Learning, [Channel representations](https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representations-of-channels). Mathlib pinned v4.19.0, Matrix.PosSemidef and Kronecker product. Previous verified C4.1 batch: https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/3 .
+
+## R4.H1 — Explicit two-path dephasing
+For t∈[-1,1], set a=√((1+t)/2), b=√((1-t)/2). The real square-root identities give a²+b²=1 and a²-b²=t. K₀=aI and K₁=bZ satisfy completeness; their summed congruences implement the entrywise dephasing law (off-diagonal scaling t). This gives the concrete Kraus representation of the earlier C7 model, thereby connecting the general map to that specific map. The hypothesis that physical exposure changes t beyond conventional noise remains open.
