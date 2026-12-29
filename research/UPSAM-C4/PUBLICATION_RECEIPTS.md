@@ -1,0 +1,2 @@
+# Publication register
+UPSAM-C4-L1, version 0.1, 28 December 2026. CC BY 4.0 manuscript. Public research archive and SciLayer are planned for this release. Do not treat an uploaded or prepared draft as a verified published article. All external venue eligibility and DOI records must be checked before submission. Physical conjecture C4-H1 remains open. Parent UPSAM v0.1 verification: run 52435825107 (13 declarations); separate from C4.
