@@ -12,18 +12,23 @@
         {
           "id": "UPSAM-C4",
           "title": "Residual Quantum Coherence",
-          "status": "C4.1 six genuine complex matrix identities kernel verified; general complete positivity, normalized density type and C4.2 real apparatus calibration open",
+          "status": "C4.1 and C4.3: six complex identities and twenty additional finite complex Kraus/instrument declarations verified; C4.2 physical calibration open",
           "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1",
           "next": [
             {
               "id": "UPSAM-C4.1",
-              "status": "ready",
-              "objective": "Next after verified complex projector/trace/partial-trace algebra: prove projector self-adjointness/idempotence and Kraus completeness then positive semidefinite preservation under arbitrary ancilla; normalized conditional density state for positive outcome probability."
+              "status": "completed-restricted",
+              "objective": "C4.3 completes supplied finite Kraus family positivity, trace/density preservation, arbitrary finite ancilla extension and normalization at positive outcome mass; broader instrument families remain open."
             },
             {
               "id": "UPSAM-C4.2",
               "status": "blocked-real-apparatus",
               "objective": "Run independent preregistered calibration and produce measured B_cal, raw herald data, controls, systematic transfer bound. Theoretical all-herald envelope prepared; actual calibration unavailable. Advance Mathlib statistical confidence proofs independently."
+            },
+            {
+              "id": "UPSAM-C4.4",
+              "status": "ready",
+              "objective": "Formalize finite measurement families as quantum instruments: Born outcome weights, nonnegative probabilities summing to one, complete positivity of each outcome map, and nonselective reconstruction of the channel. Distinguish finite from infinite-dimensional."
             }
           ],
           "c41": {
@@ -116,6 +121,224 @@
             "status": "analytical independent all-herald confidence protocol; no measured B_cal",
             "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/e2bccea1bd6c8f76c692f93de2fa920397c4739e/research/UPSAM-C4.2/pdf/UPSAM-C4.2-calibration-protocol.pdf",
             "pdf_blob": "9bf1e04a6fc309ad3138086fa49080760fe9656e"
+          },
+          "c43": {
+            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/db3120662b2ace780a98bb3f7bd2ba45194a8bad/research/UPSAM-C4.3/manuscript.md",
+            "batch_pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/8",
+            "verification": {
+              "head": "db3120662b2ace780a98bb3f7bd2ba45194a8bad",
+              "run": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52476454947/job/162340268553",
+              "observed_utc": "2026-12-29T07:54:25Z",
+              "kernel": "success",
+              "lean": "4.19.0",
+              "mathlib": "v4.19.0",
+              "theorems": [
+                {
+                  "theorem": "UPSAMConditional.positive_scalar_preserves_psd",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMConditional.outcome_trace_normalized",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMConditional.conditional_density",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMDephaseKraus.dephase_complete",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMDephaseKraus.dephase_kraus_formula",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMDephaseKraus.physical_weights",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMDephaseKraus.physical_dephase_complete",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMDephaseKraus.physical_dephase_formula",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.kraus_positive",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.kraus_trace_formula",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.kraus_trace_preserving",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.kraus_density_preserving",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.lift_adjoint",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.lift_mul",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.ancilla_kraus_complete",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.ancilla_positive",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMKraus.ancilla_density_preserving",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMProjectors.projector_idempotent",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMProjectors.projector_self_adjoint",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                },
+                {
+                  "theorem": "UPSAMProjectors.selected_outcome_positive",
+                  "axioms": [
+                    "propext",
+                    "Classical.choice",
+                    "Quot.sound"
+                  ]
+                }
+              ],
+              "hashes": [
+                {
+                  "file": "UPSAMConditional.lean",
+                  "sha256": "58910640bc88620da255a769d95d40b7e530dfbf3001ca7f0391a282ae479c37"
+                },
+                {
+                  "file": "UPSAMDephaseKraus.lean",
+                  "sha256": "ea5d6142eef6767a3553b166225e02d5670d31d2054afeec1775c955ba7d4f5a"
+                },
+                {
+                  "file": "UPSAMKraus.lean",
+                  "sha256": "6fd7193aa55d7036ce50708ff4c5f194d23113fa53a7d652015decc87809bddd"
+                },
+                {
+                  "file": "UPSAMProjectors.lean",
+                  "sha256": "21f2250983d79341704d295ce45364b0d725e291409716c3b657ecfcc579879a"
+                }
+              ],
+              "scope": "Finite complex square operators, arbitrary finite ancilla, normalized positive-probability postselection, explicit dephasing; no empirical data, new-physics evidence or converse representation theorem."
+            },
+            "status": "kernel-verified-scope",
+            "reductions": [
+              {
+                "id": "R1-H1",
+                "verified": 3
+              },
+              {
+                "id": "R2-H1",
+                "verified": 4
+              },
+              {
+                "id": "R2-H2",
+                "verified": 5
+              },
+              {
+                "id": "R3-H1",
+                "verified": 3
+              },
+              {
+                "id": "R4-H1",
+                "verified": 5
+              }
+            ],
+            "official_receipt": null,
+            "official_status": "No exact eligible registered target established for known standard channel constructions. External venue submission not completed; SciLayer file chooser did not retain selected paper."
           }
         },
         {
@@ -133,7 +356,7 @@
         {
           "id": "UPSAM-C7",
           "title": "Consistent Probabilistic Assignment Dynamics",
-          "status": "restricted analytical construction plus six verified supporting integer lemmas; empirical exposure law and new-physics identifiability open",
+          "status": "Restricted conventional finite dephasing construction, integer supporting certificates and C4.3 complex Kraus representation verified; novel exposure law and physical identifiability open.",
           "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/a998b171578e54d1a7babbe4222b25dc9f03483b/research/UPSAM-C7/manuscript.md",
           "public_batch_prs": [
             {
@@ -237,8 +460,8 @@
           "next": [
             {
               "id": "UPSAM-C7.1",
-              "status": "ready",
-              "objective": "Complex dephasing trace/composition and ancillary partial trace now kernel verified in C4.1; next explicit complex Kraus completeness and arbitrary-ancilla positivity."
+              "status": "completed-restricted",
+              "objective": "C4.3 verifies explicit complex dephasing Kraus completeness and arbitrary finite-ancilla positivity; still no new physical law."
             },
             {
               "id": "UPSAM-C7.2",
@@ -267,7 +490,8 @@
               "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b53c286a9ca1320971fdb2c7e764118406f12405/research/UPSAM-C7/pdf/C7-R3-H2.pdf",
               "blob": "570a513d96ed88a4f3fdcee66562665ebf8fe534"
             }
-          ]
+          ],
+          "c43_bridge": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/8"
         }
       ]
     },
@@ -424,6 +648,7 @@
   ],
   "publication": {
     "C7": "owner GitHub batch PRs open; external eligibility/novelty not established; no official submission or publication receipt",
-    "C4": "SciLayer receipt previously reported; reconcile exact receipt independently; no duplication"
+    "C4": "SciLayer receipt previously reported; reconcile exact receipt independently; no duplication",
+    "C43": "Canonical owner PR open, 20 verified declarations. SciLayer upload blocked by file selection, no receipt; standard facts no established official target. Review external eligibility before submission."
   }
 }
