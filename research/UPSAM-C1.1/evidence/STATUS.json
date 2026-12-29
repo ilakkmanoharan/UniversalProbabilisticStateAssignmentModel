@@ -1,0 +1,17 @@
+{
+  "theory_id":"UPSAM",
+  "objective_id":"UPSAM-C1.1",
+  "area":"UPSAM-A2",
+  "question":"When do overlapping classical finite local record tables admit a global joint distribution?",
+  "lemma":"C1.1",
+  "status":"analytical result and finite synthetic checks; Lean candidate pending trusted run",
+  "checked_experiment":"evidence/synthetic.json",
+  "scope":"Three binary variables with common singleton probabilities; no physical or novelty claim.",
+  "hypotheses":[
+    {"id":"C1.1-R1-H1","statement":"Global joint existence iff the triple-event moment lies in the nonempty interval [L,U].","dependencies":["Common record identity","Normalized shared singleton moments"],"analytical":"proved in companion paper","lean_declarations":["UPSAMMarginals.interval_iff","UPSAMMarginals.atoms_sum","UPSAMMarginals.reproduce_moments"],"lean_scope":"rational pointwise inequalities and reconstruction identities, not a separately quantified probability-space theorem", "kernel":"pending","axioms":"not observed","next":"Verify exact source; extend to full interval nonemptiness if useful."},
+    {"id":"C1.1-R2-H1","statement":"Symmetric unbiased three-bit tables have a joint iff disagreement q ≤ 2/3.","dependencies":["C1.1-R1-H1","Unbiased bits","Equal pair disagreement probabilities"],"analytical":"sharp bound and explicit witness proved in companion paper","lean_declarations":["UPSAMMarginals.disagreement_budget","UPSAMMarginals.symmetric_bound"],"lean_scope":"necessity only; converse analytical and tested","kernel":"pending","axioms":"not observed","next":"Formalize exact mixture sufficiency and context hypergraph gluing."}
+  ],
+  "toolchain":"leanprover/lean4:v4.19.0","mathlib":"v4.19.0",
+  "official_submission":"not eligible: no registered exact open target or novel theorem demonstrated",
+  "physical_claim":"open; no experimental observations"
+}
