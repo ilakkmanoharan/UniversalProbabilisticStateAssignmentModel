@@ -278,14 +278,92 @@
         {
           "id": "UPSAM-C1",
           "title": "Contextual Record Reconstruction",
-          "status": "open",
+          "status": "C1.1 restricted classical three-bit extension criterion analytically established; five rational Lean declarations kernel verified; general contextual extension remains open",
           "next": [
             {
               "id": "UPSAM-C1.1",
+              "status": "completed-restricted",
+              "objective": "Finite compatibility of consistent marginal records; distinguish joint extension from contextuality.",
+              "scope": "Rational inequalities, reconstruction identities and symmetric necessity. Existence/converse analytical; classical three binary records only. No empirical or new physics claim."
+            },
+            {
+              "id": "UPSAM-C1.2",
               "status": "ready",
-              "objective": "Finite compatibility of consistent marginal records; distinguish joint extension from contextuality."
+              "objective": "Investigate finite acyclic context-tree gluing versus cyclic obstruction; define support-zero handling and compare with established junction-tree/contextuality results before novelty claims."
             }
-          ]
+          ],
+          "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/629707e5fb32acc49674020f9e948b4f1e0aac75/research/UPSAM-C1.1/manuscript.md",
+          "c11": {
+            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/629707e5fb32acc49674020f9e948b4f1e0aac75/research/UPSAM-C1.1/manuscript.md",
+            "receipt": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/629707e5fb32acc49674020f9e948b4f1e0aac75/research/UPSAM-C1.1/evidence/CHECKER_RECEIPT.md",
+            "public_batch_prs": [
+              {
+                "repo": "UniversalProbabilisticStateAssignmentModel",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/5",
+                "head": "629707e5fb32acc49674020f9e948b4f1e0aac75"
+              },
+              {
+                "repo": "lemmalib",
+                "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/94",
+                "head": "85c561c3275b0e58b235adf203a2bbc8a53bf730"
+              },
+              {
+                "repo": "ilak-conjectures",
+                "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/91",
+                "head": "b7cdaf221fc07c0da8ec275c8d0c9b5f7a88c951"
+              },
+              {
+                "repo": "LemmaPilot-evidence",
+                "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/68",
+                "head": "af6e93c5143ca61a3509e64bf338fbe051b3e735"
+              }
+            ],
+            "component_prs": [
+              "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/6",
+              "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/7"
+            ],
+            "verification": {
+              "run": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52475216145/job/162336203813",
+              "head": "629707e5fb32acc49674020f9e948b4f1e0aac75",
+              "source_blob": "996975b474dff153401e1d601ea6388055911b1a",
+              "source_sha256": "f02d4cd18278bc10a08a5991d4c277cb480d18b14a32ee504dc43ba52622543d",
+              "observed_utc": "2026-12-29T07:45:17Z",
+              "lean": "4.19.0",
+              "mathlib": "v4.19.0",
+              "kernel": "success",
+              "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "theorems": [
+                "interval_iff",
+                "atoms_sum",
+                "reproduce_moments",
+                "disagreement_budget",
+                "symmetric_bound"
+              ],
+              "scope": "Rational inequalities, reconstruction identities and symmetric necessity. Existence/converse analytical; classical three binary records only. No empirical or new physics claim."
+            },
+            "synthetic": {
+              "integer_moment_candidates": 184819,
+              "compatible_candidates": 2957,
+              "enumerated_histograms": 3002,
+              "symmetric_rational_cases": 5150
+            },
+            "reductions": [
+              {
+                "id": "UPSAM-C1.1-R1-H1",
+                "status": "analytical construction; interval and reconstruction identities kernel verified"
+              },
+              {
+                "id": "UPSAM-C1.1-R2-H1",
+                "status": "necessity kernel verified; sufficiency via analytic mixture"
+              }
+            ],
+            "official_receipt": null,
+            "official_status": "No exact eligible registered target established; known classical marginal compatibility, no novelty claim. GitHub archival PRs open, not external venue acceptance."
+          }
         },
         {
           "id": "UPSAM-C6",
