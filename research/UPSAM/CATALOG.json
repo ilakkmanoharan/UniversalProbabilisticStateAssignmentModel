@@ -68,7 +68,52 @@
               "Classical.choice",
               "Quot.sound"
             ],
-            "scope": "Complex two-path matrix algebra; not complete positivity or all generalized instruments"
+            "scope": "Complex two-path matrix algebra; not complete positivity or all generalized instruments",
+            "pdfs": [
+              {
+                "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/11f09ec8c0ac2165f3aee70e4150010303e1d95c/research/UPSAM-C4.1/pdf/UPSAM-C4.1-main.pdf",
+                "blob": "3ff25a9bf44d539a959622113bfdfa5860f61214"
+              },
+              {
+                "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/11f09ec8c0ac2165f3aee70e4150010303e1d95c/research/UPSAM-C4.1/pdf/C4.1-R1-H1.pdf",
+                "blob": "474576c70ab08ba30d71dd12ed374852c9dc9769"
+              },
+              {
+                "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/11f09ec8c0ac2165f3aee70e4150010303e1d95c/research/UPSAM-C4.1/pdf/C4.1-R2-H1.pdf",
+                "blob": "f962c3ae65e9604921a6cb2665ac322fe79e3fdb"
+              },
+              {
+                "url": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/11f09ec8c0ac2165f3aee70e4150010303e1d95c/research/UPSAM-C4.1/pdf/C4.1-R3-H1.pdf",
+                "blob": "cdedc77e6db781816d7ccec483c6ecea0fc15309"
+              }
+            ],
+            "current_pdf_head": "11f09ec8c0ac2165f3aee70e4150010303e1d95c"
+          },
+          "c42": {
+            "paper": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b5ef05ead14a58fcf6cb29d39f5430fd90888bd2/research/UPSAM-C4.2/calibration_protocol.md",
+            "public_batch_prs": [
+              {
+                "repo": "UniversalProbabilisticStateAssignmentModel",
+                "pr": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/4",
+                "head": "b5ef05ead14a58fcf6cb29d39f5430fd90888bd2"
+              },
+              {
+                "repo": "lemmalib",
+                "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/93",
+                "head": "2dc9715ff668a908f222769c4b4fddc43e929660"
+              },
+              {
+                "repo": "ilak-conjectures",
+                "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/90",
+                "head": "67f5d3e9d94113d37165399f4cf433776ba6dee2"
+              },
+              {
+                "repo": "LemmaPilot-evidence",
+                "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/67",
+                "head": "1f125b324e8f2d114eb90f44a005c6710d4c42dd"
+              }
+            ],
+            "status": "analytical independent all-herald confidence protocol; no measured B_cal"
           }
         },
         {
