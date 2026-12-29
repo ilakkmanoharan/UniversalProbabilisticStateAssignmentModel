@@ -45,3 +45,5 @@ Status: open
 - C4.2 analytical independent calibration protocol; actual apparatus observations unavailable. [Protocol](https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/b5ef05ead14a58fcf6cb29d39f5430fd90888bd2/research/UPSAM-C4.2/calibration_protocol.md), [batch PR #4](https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/4).
 - C4 earlier [batch PR #1](https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1), previously reported 15 supporting theorems and 29,442 synthetic checks, no actual apparatus data. Reconcile historical publication receipts without duplicate deposit.
 - No C7/C4.1/C4.2 external publication or upstream acceptance claimed; ordinary standard mathematical results not submitted as novel or falsely represented as eligible.
+
+- [C4.2 calibration protocol PDF](https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/e2bccea1bd6c8f76c692f93de2fa920397c4739e/research/UPSAM-C4.2/pdf/UPSAM-C4.2-calibration-protocol.pdf) (theoretical, no experimental data).

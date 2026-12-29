@@ -113,7 +113,9 @@
                 "head": "1f125b324e8f2d114eb90f44a005c6710d4c42dd"
               }
             ],
-            "status": "analytical independent all-herald confidence protocol; no measured B_cal"
+            "status": "analytical independent all-herald confidence protocol; no measured B_cal",
+            "pdf": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/e2bccea1bd6c8f76c692f93de2fa920397c4739e/research/UPSAM-C4.2/pdf/UPSAM-C4.2-calibration-protocol.pdf",
+            "pdf_blob": "9bf1e04a6fc309ad3138086fa49080760fe9656e"
           }
         },
         {
