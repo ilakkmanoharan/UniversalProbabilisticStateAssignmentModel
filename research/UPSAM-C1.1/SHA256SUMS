@@ -1,4 +1,5 @@
-347dfd6e52f455dc5117257016eecb0992edb293120e2ab9afa584711780133a  ./evidence/STATUS.json
+980f806456caa8eafab2d2afd78b2513d1e343180b108c9973410f26e03f1d19  ./evidence/CHECKER_RECEIPT.md
+1f41a1de8a98c2aa0d28f160b5e653066179af31b3ac19bebcd5f90e224cf925  ./evidence/STATUS.json
 c85ed6a0e8a8f3c08292fef9520a638a5a91e3179e457de353d1c88fb604a435  ./evidence/synthetic.json
 595ce7fd895a2ecbebecf0e33a2ccada280f2fa5f08353129b61734f7dc6b832  ./experiments/checks.py
 f02d4cd18278bc10a08a5991d4c277cb480d18b14a32ee504dc43ba52622543d  ./formal/UPSAMMarginals.lean
