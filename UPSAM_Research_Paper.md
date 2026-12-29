@@ -213,7 +213,7 @@ This follows by expanding $\langle+|\rho_P|+\rangle$. For phase scans with equal
 
 A minimal operational extension introduces a test parameter $\epsilon$ in the case of experimentally calibrated orthogonal path records, predicting
 
-$$p_0^{\rm ext}(\phi)=\tfrac12(1+\epsilon\cos\phi),\quad |\epsilon|\leq1.$$
+$$p_0^{\mathrm{ext}}(\phi)=\tfrac12(1+\epsilon\cos\phi),\quad |\epsilon|\leq1.$$
 
 The null model has $\epsilon=0$ only in the ideal orthogonal-marker limit; actual residual overlap, phase error, visibility calibration and loss must enter the null. This formula defines a restricted probability model, not a complete new quantum channel or proof of non-collapse. If $\epsilon\ne0$ after all standard corrections, it could motivate investigation of apparatus effects or a new operational model. The extension must separately be shown to obey positivity, complete positivity when relevant, complementarity, conservation laws, and no-signalling. A null result bounds this parameter and cannot exclude every no-collapse interpretation.
 

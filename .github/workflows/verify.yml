@@ -1,0 +1,30 @@
+name: UPSAM finite Lean verification
+on:
+  push:
+    paths:
+      - 'formal/**'
+      - 'lean-toolchain'
+      - 'experiments/**'
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the pinned Lean toolchain
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check exact source
+        run: |
+          set -o pipefail
+          lean --version
+          sha256sum formal/UPSAM.lean
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' formal/UPSAM.lean; then exit 1; fi
+          lean formal/UPSAM.lean | tee lean-audit.txt
+          python3 experiments/checks.py

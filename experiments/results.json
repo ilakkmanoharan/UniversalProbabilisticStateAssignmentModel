@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "scope": "exact synthetic arithmetic only",
+  "checks": {
+    "phase_witness": 3,
+    "regenerated_superposition": 2,
+    "CHSH_deterministic_assignments": 16,
+    "record_pair_compatibility": 144,
+    "two_branch_mass": 625,
+    "interference_probability_cases": 804
+  },
+  "total_cases": 1594,
+  "example_predictions": [
+    {
+      "gamma": "0",
+      "phi": "0",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "0",
+      "phi": "pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "0",
+      "phi": "pi",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "0",
+      "phi": "3pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1/4",
+      "phi": "0",
+      "p0": "5/8",
+      "p1": "3/8"
+    },
+    {
+      "gamma": "1/4",
+      "phi": "pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1/4",
+      "phi": "pi",
+      "p0": "3/8",
+      "p1": "5/8"
+    },
+    {
+      "gamma": "1/4",
+      "phi": "3pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1/2",
+      "phi": "0",
+      "p0": "3/4",
+      "p1": "1/4"
+    },
+    {
+      "gamma": "1/2",
+      "phi": "pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1/2",
+      "phi": "pi",
+      "p0": "1/4",
+      "p1": "3/4"
+    },
+    {
+      "gamma": "1/2",
+      "phi": "3pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1",
+      "phi": "0",
+      "p0": "1",
+      "p1": "0"
+    },
+    {
+      "gamma": "1",
+      "phi": "pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    },
+    {
+      "gamma": "1",
+      "phi": "pi",
+      "p0": "0",
+      "p1": "1"
+    },
+    {
+      "gamma": "1",
+      "phi": "3pi/2",
+      "p0": "1/2",
+      "p1": "1/2"
+    }
+  ]
+}
