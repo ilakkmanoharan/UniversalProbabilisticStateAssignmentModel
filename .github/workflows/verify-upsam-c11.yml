@@ -1,0 +1,38 @@
+name: UPSAM C1.1 finite marginal consistency
+on:
+  pull_request:
+    paths:
+      - 'research/UPSAM-C1.1/formal/**'
+      - 'research/UPSAM-C1.1/experiments/**'
+      - '.github/workflows/verify-upsam-c11.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false && github.head_ref == 'research/upsam-c11-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/UPSAM-C1.1/formal
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch pinned dependency and binary cache
+        run: |
+          lake update
+          lake exe cache get
+      - name: Kernel and exact checks
+        run: |
+          set -o pipefail
+          lean --version
+          sha256sum UPSAMMarginals.lean
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' UPSAMMarginals.lean; then exit 1; fi
+          lake env lean UPSAMMarginals.lean 2>&1 | tee /tmp/c11-lean.log
+          if grep -q sorryAx /tmp/c11-lean.log; then exit 1; fi
+          python3 ../experiments/checks.py
