@@ -1,0 +1,37 @@
+name: UPSAM-C4 finite Lean and exact checks
+on:
+  push:
+    branches: ['research/upsam-c4*']
+    paths:
+      - 'research/UPSAM-C4/lean/**'
+      - 'research/UPSAM-C4/experiments/**'
+      - 'research/UPSAM-C4/tests/**'
+      - '.github/workflows/verify-upsam-c4.yml'
+  pull_request:
+    paths:
+      - 'research/UPSAM-C4/lean/**'
+      - 'research/UPSAM-C4/experiments/**'
+      - 'research/UPSAM-C4/tests/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check source and report axioms
+        run: |
+          set -o pipefail
+          lean --version
+          sha256sum research/UPSAM-C4/lean/UPSAMC4.lean
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' research/UPSAM-C4/lean/UPSAMC4.lean; then exit 1; fi
+          lean research/UPSAM-C4/lean/UPSAMC4.lean
+          python3 research/UPSAM-C4/experiments/checks.py
+          python3 -m unittest discover -s research/UPSAM-C4/tests -v
